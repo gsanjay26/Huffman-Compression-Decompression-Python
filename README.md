@@ -7,11 +7,11 @@ It reduces the size of text files by assigning shorter binary codes to frequentl
 - Compresses text files into .bin files.
 - Decompresses files back into their original text.
 - huffman.py – Contains the Huffman Coding implementation.
-- useHuffman.py – Runs the compression and decompression.
+- run.py – Runs the compression and decompression.
 - example.txt – Sample input file.
 Run the following command in the terminal:
 ```
-python3 useHuffman.py
+python3 run.py
 ```
 After running the program:
 - example.bin – Compressed file.
