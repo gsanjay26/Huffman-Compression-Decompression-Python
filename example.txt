@@ -1,0 +1,18 @@
+Huffman coding is a data compression technique that helps reduce the
+size of files. It works by assigning shorter binary codes to characters
+that appear more frequently and longer codes to characters that appear
+less frequently.
+
+For example, in a paragraph, the letter ‘e’ may appear many times.
+Huffman coding gives it a shorter code than a character that appears
+only once. Each character receives a unique code, so the original text
+can be recovered during decompression.
+
+The algorithm first counts how often each character occurs. It then
+builds a binary tree using a min heap. The tree is used to generate
+binary codes for every character.
+
+This file can be used to test the Huffman coding program. Try
+compressing it and then decompressing the generated file. Compare the
+original text with the decompressed text to check whether both are the
+same.
